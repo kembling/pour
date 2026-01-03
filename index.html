@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Latte Art Training in Johannesburg. 10 years experience at Tashas, Vida e Cafe, and Ciro Academy certified.">
+    <meta name="description" content="Professional Latte Art Training in Johannesburg. Elevate your coffee shop's staff skills with expert barista workshops. Specialized in milk texture and advanced art.">
+    <meta name="keywords" content="Latte Art Training Johannesburg, Barista Workshop JHB, Coffee Art Teacher South Africa, Barista Skills Training Sandton, Rosebank Coffee Consultant">
+    <title>The Pour Lab JHB | Professional Barista Mastery</title>
+    <link rel="icon" href="favicon (18).ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="reveal">The Pour Lab JHB</h1>
+            <p class="reveal">Ciro Certified • 10 Years Experience • Master the Craft</p>
+            <a href="#gallery" class="btn reveal">View the Art</a>
+        </div>
+    </header>
+
+    <section class="section reveal" id="about">
+        <div class="container">
+            <h2>10 Years Behind the Machine</h2>
+            <p class="about-text">
+                I bring a decade of high-volume excellence from JHB’s most iconic bars, including <strong>Vida e Caffè</strong> and <strong>Tashas</strong>, as well as luxury service at <strong>Mint Hotel (Sandton)</strong>. 
+                <br><br>
+                As a <strong>Ciro Coffee Academy certified</strong> professional, I have elevated teams at legendary local spots like <strong>Hell's Kitchen</strong> and <strong>La Santa (Melville)</strong>. I don't just teach art; I teach the speed and consistency required for the Johannesburg rush.
+            </p>
+        </div>
+    </section>
+
+    <section class="section reveal" id="curriculum" style="background: #111;">
+        <div class="container">
+            <h2>Training Curriculum</h2>
+            <div class="curriculum-grid">
+                <div class="module"><i class="fas fa-tint"></i><h3>Milk Science</h3><p>Mastering micro-foam and temperature.</p></div>
+                <div class="module"><i class="fas fa-bolt"></i><h3>The Rush Flow</h3><p>Efficiency techniques from Vida & Tashas.</p></div>
+                <div class="module"><i class="fas fa-paint-brush"></i><h3>Art Mastery</h3><p>From basic hearts to advanced Swan designs.</p></div>
+                <div class="module"><i class="fas fa-broom"></i><h3>Station Care</h3><p>Ciro-standard machine hygiene.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section reveal" id="gallery">
+        <div class="container">
+            <h2>Portfolio</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="images/IMG-20251016-WA0027.jpg" alt="Latte Art 1"></div>
+                <div class="gallery-item"><img src="images/IMG-20251021-WA0015.jpg" alt="Latte Art 2"></div>
+                <div class="gallery-item"><img src="images/IMG-20251021-WA0018.jpg" alt="Latte Art 3"></div>
+                <div class="gallery-item"><img src="images/IMG-20251021-WA0019.jpg" alt="Latte Art 4"></div>
+                <div class="gallery-item"><img src="images/IMG-20251021-WA0021.jpg" alt="Latte Art 5"></div>
+                <div class="gallery-item"><img src="images/IMG-20251021-WA0022.jpg" alt="Latte Art 6"></div>
+                <div class="gallery-item"><img src="images/IMG-20251021-WA0015.jpg" alt="Latte Art 7"></div>
+                <div class="gallery-item"><img src="images/IMG-20251021-WA0024.jpg" alt="Latte Art 8"></div>
+                <div class="gallery-item"><img src="images/IMG-20251021-WA0015.jpg" alt="Latte Art 9"></div>
+                <div class="gallery-item"><img src="images/IMG-20251021-WA0021.jpg" alt="Latte Art 10"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section reveal" id="packages" style="background: #111;">
+        <div class="container">
+            <h2>Value Packages</h2>
+            <div class="pricing-grid">
+                <div class="card">
+                    <h3>Individual</h3>
+                    <div class="price">R600<span>/hr</span></div>
+                    <button class="btn" onclick="selectPackage('Individual')">Book Now</button>
+                </div>
+                <div class="card popular">
+                    <div class="badge">Recommended</div>
+                    <h3>Team Workshop</h3>
+                    <div class="price">R1,200</div>
+                    <button class="btn" onclick="selectPackage('Team')">Book Now</button>
+                </div>
+                <div class="card">
+                    <h3>The Glow-Up</h3>
+                    <div class="price">R2,200</div>
+                    <button class="btn" onclick="selectPackage('Glow-Up')">Book Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section reveal" id="contact">
+        <div class="contact-form">
+            <h2>Reserve Your Date</h2>
+            <form action="https://formspree.io/f/xaqnbnlj"
+                     method="POST" enctype="multipart/form-data" id="bookingForm">
+                <input type="text" id="cafeName" placeholder="Cafe Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <select id="packageSelect">
+                    <option value="Individual">Individual Session (R600)</option>
+                    <option value="Team">Team Workshop (R1,200)</option>
+                    <option value="Glow-Up">The Full Glow-Up (R2,200)</option>
+                </select>
+                <button type="submit" class="btn" style="width:100%">Send Inquiry</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        
+        <p>&copy; 2026 The Pour Lab JHB</p>
+    </footer>
+
+    <a href="https://wa.me/27653156865" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="java.js"></script>
+</body>
+</html>
